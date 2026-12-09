@@ -3,116 +3,194 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Anix — Portfolio</title>
-    <meta name="description" content="Portfolio d'Anix : projets web, jeux et outils en PHP et JavaScript." />
+    <title>portfolio-model — Construis ton portfolio</title>
+    <meta
+      name="description"
+      content="Modele et guide pour construire ton portfolio personnel : informations a montrer, checklist et exemples par type de portfolio."
+    />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <header class="site-header">
       <div class="wrap header-inner">
-        <a class="brand" href="#top">Anix</a>
+        <a class="brand" href="#top">portfolio-model</a>
         <nav aria-label="Navigation principale">
-          <a href="#projets">Projets</a>
-          <a href="#competences">Compétences</a>
-          <a href="#contact">Contact</a>
+          <a href="#types">Types</a>
+          <a href="#checklist">Checklist</a>
+          <a href="#conseils">Conseils</a>
+          <a href="#utiliser">Utiliser</a>
         </nav>
       </div>
     </header>
 
     <main id="top">
       <section class="hero wrap">
-        <p class="tag">Étudiant en informatique</p>
-        <h1>Je construis des projets web, des jeux et des outils simples.</h1>
+        <p class="tag">Modele gratuit · HTML, CSS, JavaScript</p>
+        <h1>Construis ton portfolio, etape par etape.</h1>
         <p class="lead">
-          Je m'appelle Anix. J'apprends le développement web et je publie mes projets sur GitHub.
-          J'aime écrire du code clair et résoudre des problèmes concrets.
+          Ce depot montre les informations a mettre dans un portfolio personnel.
+          Choisis ton type de portfolio, suis la checklist, puis publie ta page.
+          Aucun compte payant et aucun outil complique.
         </p>
         <div class="hero-actions">
-          <a class="btn" href="#projets">Voir mes projets</a>
-          <a class="btn btn-ghost" href="https://github.com/Anix-123" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="#checklist">Voir la checklist</a>
+          <a class="btn btn-ghost" href="#types">Choisir un type</a>
         </div>
       </section>
 
-      <section id="projets" class="wrap section">
-        <h2>Projets</h2>
-        <p class="section-lead">Quatre projets, du site PHP au bot WhatsApp.</p>
+      <section id="types" class="wrap section">
+        <h2>1. Choisis ton type de portfolio</h2>
+        <p class="section-lead">
+          Chaque type montre des informations differentes. Clique sur un type pour voir la liste.
+        </p>
 
-        <div class="grid">
-          <article class="card">
-            <h3>Web_Projects</h3>
-            <p>Collection de mes projets web en PHP : pages, formulaires et petites applications.</p>
-            <ul class="tags">
-              <li>PHP</li>
-              <li>HTML</li>
-              <li>CSS</li>
+        <div class="tabs" role="tablist" aria-label="Types de portfolio">
+          <button class="tab is-active" role="tab" data-target="type-etudiant" aria-selected="true">Etudiant</button>
+          <button class="tab" role="tab" data-target="type-developpeur" aria-selected="false">Developpeur</button>
+          <button class="tab" role="tab" data-target="type-creatif" aria-selected="false">Creatif</button>
+          <button class="tab" role="tab" data-target="type-pro" aria-selected="false">Professionnel</button>
+        </div>
+
+        <div class="panels">
+          <article id="type-etudiant" class="panel is-active" role="tabpanel">
+            <h3>Portfolio d'etudiant</h3>
+            <p class="panel-lead">Pour une ecole, une bourse ou un premier stage.</p>
+            <h4>A montrer</h4>
+            <ul class="list">
+              <li>Ton nom, ta formation et ton etablissement.</li>
+              <li>Ton objectif : stage, bourse, admission.</li>
+              <li>Deux ou trois projets scolaires, avec une photo ou une capture.</li>
+              <li>Ton role exact dans chaque projet.</li>
+              <li>Les competences que tu apprends et celles que tu maitrises.</li>
+              <li>Les langues et leur niveau.</li>
+              <li>Les activites : club, benevolat, sport, concours.</li>
+              <li>Un contact simple : email et un reseau.</li>
             </ul>
-            <div class="card-links">
-              <a href="https://web-projects-psi-nine.vercel.app" target="_blank" rel="noopener">Voir le site</a>
-              <a href="https://github.com/Anix-123/Web_Projects" target="_blank" rel="noopener">Code</a>
-            </div>
+            <p class="example">Exemple : « Projet ParcoursUE — application Java pour verifier les prerequis d'une unite d'enseignement. Mon role : code et tests. »</p>
           </article>
 
-          <article class="card">
-            <h3>ParcoursUE-v1</h3>
-            <p>Projet scolaire en JavaScript : une institution fictive suit les notes des étudiants et vérifie les prérequis d'une unité d'enseignement.</p>
-            <ul class="tags">
-              <li>JavaScript</li>
-              <li>Scolaire</li>
+          <article id="type-developpeur" class="panel" role="tabpanel">
+            <h3>Portfolio de developpeur</h3>
+            <p class="panel-lead">Pour un stage, un emploi ou des missions freelance.</p>
+            <h4>A montrer</h4>
+            <ul class="list">
+              <li>Ton nom et un titre clair : « Developpeur web junior ».</li>
+              <li>Trois a six projets, du plus recent au plus ancien.</li>
+              <li>Pour chaque projet : le probleme, ton role, le resultat.</li>
+              <li>Un lien vers une demo et un lien vers le code.</li>
+              <li>Les technologies : langages, frameworks, outils.</li>
+              <li>Ton profil GitHub et tes contributions open source.</li>
+              <li>Une experience ou un stage, meme court.</li>
+              <li>Ton contact.</li>
             </ul>
-            <div class="card-links">
-              <a href="https://github.com/Anix-123/ParcoursUE-v1" target="_blank" rel="noopener">Code</a>
-            </div>
+            <p class="example">Exemple : « Bot WhatsApp — Node.js. Mon role : commandes et tests. Resultat : 3 commandes, 8 tests automatiques. »</p>
           </article>
 
-          <article class="card">
-            <h3>TicTacToe_WithMinimax</h3>
-            <p>Jeu de morpion avec une intelligence artificielle qui utilise l'algorithme minimax.</p>
-            <ul class="tags">
-              <li>JavaScript</li>
-              <li>IA</li>
-              <li>Jeu</li>
+          <article id="type-creatif" class="panel" role="tabpanel">
+            <h3>Portfolio creatif</h3>
+            <p class="panel-lead">Pour le design, l'image, la video, la musique ou l'ecriture.</p>
+            <h4>A montrer</h4>
+            <ul class="list">
+              <li>Ton nom et ta discipline.</li>
+              <li>Cinq a huit creations, en grand format.</li>
+              <li>Des images nettes ou des extraits courts.</li>
+              <li>Une phrase pour chaque projet : l'idee et ton role.</li>
+              <li>Les outils : logiciels, materiel, techniques.</li>
+              <li>Les clients, les expositions ou les publications.</li>
+              <li>Un ou deux croquis pour montrer ta methode.</li>
+              <li>Ton contact et tes reseaux.</li>
             </ul>
-            <div class="card-links">
-              <a href="https://github.com/Anix-123/TicTacToe_WithMinimax" target="_blank" rel="noopener">Code</a>
-            </div>
+            <p class="example">Exemple : « Affiche pour un concert. Mon role : direction artistique et mise en page. Outils : Figma et Illustrator. »</p>
           </article>
 
-          <article class="card">
-            <h3>anix-wa-bot</h3>
-            <p>Bot WhatsApp en Node.js. Il lit les messages et répond à quelques commandes simples.</p>
-            <ul class="tags">
-              <li>Node.js</li>
-              <li>WhatsApp</li>
+          <article id="type-pro" class="panel" role="tabpanel">
+            <h3>Portfolio professionnel</h3>
+            <p class="panel-lead">Pour une reconversion, une promotion ou un nouveau poste.</p>
+            <h4>A montrer</h4>
+            <ul class="list">
+              <li>Ton nom, ton titre et ton secteur.</li>
+              <li>Un resume de trois lignes sur ce que tu apportes.</li>
+              <li>Tes experiences, avec des resultats chiffres.</li>
+              <li>Tes competences les plus utiles au poste vise.</li>
+              <li>Tes formations et tes certifications.</li>
+              <li>Deux ou trois realisations concretes.</li>
+              <li>Une recommandation, si tu en as une.</li>
+              <li>Ton CV en PDF et ton contact.</li>
             </ul>
-            <div class="card-links">
-              <a href="https://github.com/Anix-123/anix-wa-bot" target="_blank" rel="noopener">Code</a>
-            </div>
+            <p class="example">Exemple : « J'ai reduit le temps de traitement d'une demande de 30 % avec un nouveau tableau de suivi. »</p>
           </article>
         </div>
       </section>
 
-      <section id="competences" class="wrap section">
-        <h2>Compétences</h2>
-        <ul class="skills">
-          <li>HTML et CSS</li>
-          <li>JavaScript</li>
-          <li>PHP</li>
-          <li>Node.js</li>
-          <li>Git et GitHub</li>
-          <li>Algorithmes</li>
+      <section id="checklist" class="wrap section">
+        <h2>2. Suis la checklist</h2>
+        <p class="section-lead">
+          Ces informations servent dans tous les portfolios. Coche chaque ligne quand elle est prete.
+        </p>
+        <p class="progress-label"><span id="progress-count">0</span> / <span id="progress-total">0</span> elements prets</p>
+        <div class="progress"><span id="progress-bar"></span></div>
+
+        <div class="check-grid">
+          <label class="check"><input type="checkbox" /><span><strong>Nom et prenom.</strong> En haut de la page, en grand.</span></label>
+          <label class="check"><input type="checkbox" /><span><strong>Un titre.</strong> Exemple : « Etudiant en informatique ».</span></label>
+          <label class="check"><input type="checkbox" /><span><strong>Une presentation courte.</strong> Deux ou trois phrases, pas plus.</span></label>
+          <label class="check"><input type="checkbox" /><span><strong>Une photo.</strong> Simple et nette. Facultatif, mais utile.</span></label>
+          <label class="check"><input type="checkbox" /><span><strong>Un contact.</strong> Email et un reseau : GitHub, LinkedIn.</span></label>
+          <label class="check"><input type="checkbox" /><span><strong>Trois projets au moins.</strong> Chacun avec une image et un lien.</span></label>
+          <label class="check"><input type="checkbox" /><span><strong>Ton role.</strong> Ecris ce que tu as fait toi-meme.</span></label>
+          <label class="check"><input type="checkbox" /><span><strong>Un resultat.</strong> Un chiffre ou un fait concret.</span></label>
+          <label class="check"><input type="checkbox" /><span><strong>Une section competences.</strong> Six lignes au maximum.</span></label>
+          <label class="check"><input type="checkbox" /><span><strong>Ta formation.</strong> Ecole, annee, diplome.</span></label>
+          <label class="check"><input type="checkbox" /><span><strong>Ton CV en PDF.</strong> Un lien depuis la page.</span></label>
+          <label class="check"><input type="checkbox" /><span><strong>Le rendu mobile.</strong> Teste la page sur un telephone.</span></label>
+        </div>
+      </section>
+
+      <section id="conseils" class="wrap section">
+        <h2>3. Applique ces regles</h2>
+        <ul class="rules">
+          <li><strong>Une page suffit.</strong> Pas besoin de dix pages.</li>
+          <li><strong>Montre, ne raconte pas.</strong> Un projet vaut mieux qu'une liste de qualites.</li>
+          <li><strong>Ecris court.</strong> Une phrase par idee. Le lecteur lit vite.</li>
+          <li><strong>Mets tes vrais projets.</strong> Un petit projet fini vaut mieux qu'un grand projet vide.</li>
+          <li><strong>Range les projets.</strong> Le plus recent en premier.</li>
+          <li><strong>Protege tes donnees.</strong> Pas d'adresse, pas de numero, pas de nom d'ecole si tu ne veux pas.</li>
+          <li><strong>Mets a jour la page.</strong> Une date recente inspire confiance.</li>
         </ul>
       </section>
 
-      <section id="contact" class="wrap section">
-        <h2>Contact</h2>
-        <p>Tu veux parler d'un projet ou poser une question ? Écris-moi sur GitHub.</p>
-        <a class="btn" href="https://github.com/Anix-123" target="_blank" rel="noopener">github.com/Anix-123</a>
+      <section id="utiliser" class="wrap section">
+        <h2>4. Utilise ce modele</h2>
+        <ol class="steps">
+          <li>
+            <strong>Cree ton copie.</strong> Clique sur « Fork » en haut de la page GitHub.
+            Tu obtiens ta propre version du depot.
+          </li>
+          <li>
+            <strong>Change le contenu.</strong> Ouvre <code>index.html</code> et remplace le texte
+            par tes informations. Garde la structure.
+          </li>
+          <li>
+            <strong>Change les couleurs.</strong> Dans <code>style.css</code>, modifie la ligne
+            <code>--accent</code> pour ta couleur.
+          </li>
+          <li>
+            <strong>Publie la page.</strong> Va dans <em>Settings</em>, puis <em>Pages</em>.
+            Choisis <em>Deploy from a branch</em>, la branche <code>main</code> et le dossier
+            <code>/ (root)</code>. Clique sur <em>Save</em>.
+          </li>
+          <li>
+            <strong>Montre le lien.</strong> Apres une minute, ta page est sur
+            <code>https://TON-COMPTE.github.io/portfolio-model/</code>.
+            Mets ce lien sur ton CV et ton profil.
+          </li>
+        </ol>
       </section>
     </main>
 
     <footer class="site-footer">
       <div class="wrap">
-        <p>© <span id="year">2026</span> Anix. Code sous licence GPL-3.0.</p>
+        <p>&copy; <span id="year">2026</span> portfolio-model. Modele libre, licence GPL-3.0. Fais ta propre version.</p>
       </div>
     </footer>
 
