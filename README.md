@@ -17,8 +17,8 @@ Page : https://anix-123.github.io/portfolio-model/
 ## Structure
 
 - `index.html` — la page.
-- `style.css` — les styles et la couleur principale (`--accent`).
-- `script.js` — les onglets des types et le compteur de la checklist.
+- `assets/style.css` — les styles et la couleur principale (`--accent`).
+- `assets/script.js` — les onglets des types et le compteur de la checklist.
 
 Aucune dependance, aucun build. Un serveur local suffit.
 
@@ -36,7 +36,7 @@ Puis ouvre http://127.0.0.1:8000.
 
 1. Clique sur **Fork** en haut de la page GitHub.
 2. Change le texte de `index.html`.
-3. Dans `style.css`, change la valeur de `--accent` pour ta couleur.
+3. Dans `assets/style.css`, change la valeur de `--accent` pour ta couleur.
 4. Va dans **Settings**, puis **Pages**.
 5. Choisis **Deploy from a branch**, la branche `main` et le dossier `/ (root)`.
 6. Clique sur **Save**. La page sera sur `https://TON-COMPTE.github.io/portfolio-model/`.
